@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Rodrigo Costa",
+      "username": "costarodrigo22",
+      "blocked": false
+    },
+    {
+      "id": "fd14",
+      "name": "Mateus Silva",
+      "username": "maateusilva",
+      "blocked": false
+    }
+  ]
+}
